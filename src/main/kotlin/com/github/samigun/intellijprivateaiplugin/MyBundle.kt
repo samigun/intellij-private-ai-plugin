@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.samigun.intellijprivateaiplugin
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
